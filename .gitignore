@@ -6,3 +6,4 @@ GEMINI.md
 .claude/
 # Wrangler deploy artifacts
 Chrysalis-Web/.wrangler/
+AGENTS.md
